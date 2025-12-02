@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HVACR STUDY APP – V12.5</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="matrix-canvas"></canvas>
+
+  <div id="ui-root">
+    <header class="top-bar">
+      <div class="app-title">HVACR STUDY APP</div>
+      <div class="app-subtitle">CORE • LEVEL 1 • LEVEL 2 • LEVEL 3</div>
+      <div class="powered-line">POWERED BY INVADeR GiR 👁️‍🗨️🛸</div>
+    </header>
+
+    <main class="main-panel">
+      <section class="loader-section">
+        <div class="neon-eyes">
+          <div class="eye eye-left"></div>
+          <div class="eye eye-right"></div>
+        </div>
+        <div class="status-text">LOADING INVADeR SYSTEMs…</div>
+      </section>
+
+      <section class="dashboard">
+        <h2>Empire Dashboard</h2>
+        <p class="xp-line">XP: 0 • Rank: Apprentice</p>
+
+        <div class="card core-card">
+          <h3>CORE – Math / Rigging / Prints</h3>
+          <p>Master the basics before advancing to Level 1–3.</p>
+          <div class="card-actions">
+            <button class="btn" onclick="showStub('core-exam')">Core Exam Mode</button>
+            <button class="btn" onclick="showStub('core-flashcards')">Core Flashcards</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>LEVEL 1 – Framework Ready</h3>
+          <p>Book-based modules from your Level 1 text will plug in here.</p>
+        </div>
+
+        <div class="card">
+          <h3>LEVEL 2 – Framework Ready</h3>
+          <p>Advanced troubleshooting, systems, and performance.</p>
+        </div>
+
+        <div class="card">
+          <h3>LEVEL 3 – Framework Ready</h3>
+          <p>Empire-tier mastery reserved for KING GRUICI.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bottom-bar">
+      <div class="version-line">INVADeR EMPIRE V12.5 — 100% BOOK ALIGNED</div>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="modal-title">Module Placeholder</h3>
+      <p id="modal-body">
+        This V12.5 build gives you the full visual shell (matrix rain, neon eyes, layout).
+        Hook these buttons to your existing exam & flashcard logic in GitHub so you keep
+        all your question/answer progress.
+      </p>
+      <button class="btn" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="matrix.js"></script>
+  <script src="sw-register.js"></script>
+</body>
+</html>
